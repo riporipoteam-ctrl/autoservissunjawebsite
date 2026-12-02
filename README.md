@@ -4,6 +4,14 @@ Public website for **Auto Servis Šunja**, Hajra Lakovića 38, 73000 Goražde.
 Phone **061 297 847** · Mon–Sat 10:00–18:00, Sunday closed · Peugeot specialist.
 Instagram: [@sunja_servis_peugeot](https://www.instagram.com/sunja_servis_peugeot/)
 
+## Sunday-only, once-a-month 508 drive · live opening badge (2026-11-28)
+
+- The scroll-driven Peugeot 508 world now runs **only on Sundays**, judged on the visitor's own calendar day, and **at most once per calendar month** (`sunja:508:seen:v2` month stamp, stored in localStorage with a sessionStorage fallback). Every other day the page opens straight on the hero slides; the logo intro, its experience card and the post-intro site are unchanged. `?drive=preview` still forces the scene for review, and `?skipIntro=1` still skips the loader.
+- The month is stamped as soon as the world has drawn its first frame, so a Sunday visitor cannot see the same drive again on the next Sunday of that month, and a visitor who leaves early no longer re-triggers it.
+- The scene is sharper and smoother: scroll position is now eased into the render across successive frames (a coarse or dropped scroll event can no longer become a visible jump), the sun shadow map went from 2048 to 2560 px on the full renderer, the cloud field is a 64³ volume, the day sky renders at a higher resolution while moving and while resting, resolution drops from the frame-budget guard are gentler, and a half-step dither removes 8-bit banding from the sky, the fog and the lit geometry.
+- The "Auto Servis Šunja" hero slide now carries the live opening state: **Otvoreno · do 18:00**, **Zatvoreno · otvara u 10:00**, **Zatvoreno · otvara sutra u 10:00** or **Zatvoreno · nedjeljom zatvoreno**, with a green/amber dot. It reads the same `Europe/Sarajevo` clock as the footer hours, and the clock is re-read on every minute boundary, so 18:00 closes the shop at 18:00 rather than up to a minute later. The footer status carries the same detail text.
+- `peugeot-508-world-r4.js` is requested with the new `?build=sunday-quality-4` key so returning visitors get the new scene code instead of the cached file.
+
 ## v29.0 (2026-11-12) — map finishes once, no replay, faster scrolling
 
 - Root cause: map camera progress was recalculated both forward and backward on every scroll frame, repeatedly removing the location marker and clearing `globe-complete` when visitors scrolled up. Added a permanent `mapCompleted` one-way lock for each page visit, removes the scroll listener on completion, keeps the shop marker and final camera permanently in place, and handles delayed map loads after a fast swipe past the section.
