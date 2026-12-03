@@ -1,6 +1,48 @@
 {
  "hero": [
   {
+   "href": "https://www.tiktok.com/@autoservissunja/photo/7714845650763975942",
+   "title": "Radionica, decembar 2026",
+   "date": "2026-12-02",
+   "cat": "opcenito",
+   "source": "tiktok",
+   "post_id": "7714845650763975942",
+   "media_id": "tiktok:7714845650763975942:0",
+   "media_index": 0,
+   "quality_v": 2,
+   "src": "assets/photos/tt-wide-20261202-96fb7398.webp",
+   "cat_checked": true,
+   "cat_v": true
+  },
+  {
+   "href": "https://www.tiktok.com/@autoservissunja/photo/7714845650763975942",
+   "title": "Radionica, decembar 2026",
+   "date": "2026-12-02",
+   "cat": "opcenito",
+   "source": "tiktok",
+   "post_id": "7714845650763975942",
+   "media_id": "tiktok:7714845650763975942:1",
+   "media_index": 1,
+   "quality_v": 2,
+   "src": "assets/photos/tt-wide-20261202-94df4ed0.webp",
+   "cat_checked": true,
+   "cat_v": true
+  },
+  {
+   "href": "https://www.tiktok.com/@autoservissunja/photo/7714845650763975942",
+   "title": "Radionica, decembar 2026",
+   "date": "2026-12-02",
+   "cat": "opcenito",
+   "source": "tiktok",
+   "post_id": "7714845650763975942",
+   "media_id": "tiktok:7714845650763975942:2",
+   "media_index": 2,
+   "quality_v": 2,
+   "src": "assets/photos/tt-wide-20261202-a3d07215.webp",
+   "cat_checked": true,
+   "cat_v": true
+  },
+  {
    "href": "https://www.tiktok.com/@autoservissunja/video/7712985651943148820",
    "title": "Radionica, novembar 2026",
    "date": "2026-11-27",
@@ -181,37 +223,51 @@
    "media_id": "tiktok:7696249910995258645:0",
    "media_index": 0,
    "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-wide-20261004-f4d7f335.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7692814636038622485",
-   "title": "Radionica, oktobar 2026",
-   "date": "2026-10-04",
-   "cat": "opcenito",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7692814636038622485",
-   "media_id": "tiktok:7692814636038622485:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-wide-20261004-2d828014.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7692814793178107188",
-   "title": "Glava motora",
-   "date": "2026-10-04",
-   "cat": "veliki",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7692814793178107188",
-   "media_id": "tiktok:7692814793178107188:0",
-   "media_index": 0,
-   "quality_v": 2
   }
  ],
  "gallery": [
+  {
+   "href": "https://www.tiktok.com/@autoservissunja/photo/7714845650763975942",
+   "title": "Radionica, decembar 2026",
+   "date": "2026-12-02",
+   "cat": "opcenito",
+   "source": "tiktok",
+   "post_id": "7714845650763975942",
+   "media_id": "tiktok:7714845650763975942:0",
+   "media_index": 0,
+   "quality_v": 2,
+   "src": "assets/photos/tt-20261202-96fb7398.webp",
+   "cat_checked": true,
+   "cat_v": true
+  },
+  {
+   "href": "https://www.tiktok.com/@autoservissunja/photo/7714845650763975942",
+   "title": "Radionica, decembar 2026",
+   "date": "2026-12-02",
+   "cat": "opcenito",
+   "source": "tiktok",
+   "post_id": "7714845650763975942",
+   "media_id": "tiktok:7714845650763975942:1",
+   "media_index": 1,
+   "quality_v": 2,
+   "src": "assets/photos/tt-20261202-94df4ed0.webp",
+   "cat_checked": true,
+   "cat_v": true
+  },
+  {
+   "href": "https://www.tiktok.com/@autoservissunja/photo/7714845650763975942",
+   "title": "Radionica, decembar 2026",
+   "date": "2026-12-02",
+   "cat": "opcenito",
+   "source": "tiktok",
+   "post_id": "7714845650763975942",
+   "media_id": "tiktok:7714845650763975942:2",
+   "media_index": 2,
+   "quality_v": 2,
+   "src": "assets/photos/tt-20261202-a3d07215.webp",
+   "cat_checked": true,
+   "cat_v": true
+  },
   {
    "href": "https://www.tiktok.com/@autoservissunja/video/7712985651943148820",
    "title": "Radionica, novembar 2026",
@@ -391,40 +447,54 @@
    "source": "tiktok",
    "post_id": "7696249910995258645",
    "media_id": "tiktok:7696249910995258645:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261004-f4d7f335.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7692814636038622485",
-   "title": "Radionica, oktobar 2026",
-   "date": "2026-10-04",
-   "cat": "opcenito",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7692814636038622485",
-   "media_id": "tiktok:7692814636038622485:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261004-2d828014.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7692814793178107188",
-   "title": "Glava motora",
-   "date": "2026-10-04",
-   "cat": "veliki",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7692814793178107188",
-   "media_id": "tiktok:7692814793178107188:0",
    "media_index": 0,
    "quality_v": 2
   }
  ],
  "heroMobile": [
   {
+   "href": "https://www.tiktok.com/@autoservissunja/photo/7714845650763975942",
+   "title": "Radionica, decembar 2026",
+   "date": "2026-12-02",
+   "cat": "opcenito",
+   "source": "tiktok",
+   "post_id": "7714845650763975942",
+   "media_id": "tiktok:7714845650763975942:0",
+   "media_index": 0,
+   "quality_v": 2,
+   "src": "assets/photos/tt-20261202-96fb7398.webp",
+   "cat_checked": true,
+   "cat_v": true
+  },
+  {
+   "href": "https://www.tiktok.com/@autoservissunja/photo/7714845650763975942",
+   "title": "Radionica, decembar 2026",
+   "date": "2026-12-02",
+   "cat": "opcenito",
+   "source": "tiktok",
+   "post_id": "7714845650763975942",
+   "media_id": "tiktok:7714845650763975942:1",
+   "media_index": 1,
+   "quality_v": 2,
+   "src": "assets/photos/tt-20261202-94df4ed0.webp",
+   "cat_checked": true,
+   "cat_v": true
+  },
+  {
+   "href": "https://www.tiktok.com/@autoservissunja/photo/7714845650763975942",
+   "title": "Radionica, decembar 2026",
+   "date": "2026-12-02",
+   "cat": "opcenito",
+   "source": "tiktok",
+   "post_id": "7714845650763975942",
+   "media_id": "tiktok:7714845650763975942:2",
+   "media_index": 2,
+   "quality_v": 2,
+   "src": "assets/photos/tt-20261202-a3d07215.webp",
+   "cat_checked": true,
+   "cat_v": true
+  },
+  {
    "href": "https://www.tiktok.com/@autoservissunja/video/7712985651943148820",
    "title": "Radionica, novembar 2026",
    "date": "2026-11-27",
@@ -603,34 +673,6 @@
    "source": "tiktok",
    "post_id": "7696249910995258645",
    "media_id": "tiktok:7696249910995258645:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261004-f4d7f335.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7692814636038622485",
-   "title": "Radionica, oktobar 2026",
-   "date": "2026-10-04",
-   "cat": "opcenito",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7692814636038622485",
-   "media_id": "tiktok:7692814636038622485:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261004-2d828014.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7692814793178107188",
-   "title": "Glava motora",
-   "date": "2026-10-04",
-   "cat": "veliki",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7692814793178107188",
-   "media_id": "tiktok:7692814793178107188:0",
    "media_index": 0,
    "quality_v": 2
   }
@@ -648,12 +690,6 @@
    "href": "https://www.tiktok.com/@autoservissunja/photo/7705911264454675764",
    "source": "tiktok"
   },
-  "veliki": {
-   "src": "assets/photos/tt-20261004-2d828014.webp",
-   "date": "2026-10-04",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7692814793178107188",
-   "source": "tiktok"
-  },
   "peugeot": {
    "src": "assets/photos/tt-20261108-574b96bf.webp",
    "date": "2026-11-08",
@@ -662,15 +698,15 @@
   }
  },
  "latest": {
-  "src": "assets/photos/tt-20261127-a738c888.webp",
-  "wide": "assets/photos/tt-wide-20261127-a738c888.webp",
-  "href": "https://www.tiktok.com/@autoservissunja/video/7712985651943148820",
-  "title": "Radionica, novembar 2026",
-  "date": "2026-11-27",
+  "src": "assets/photos/tt-20261202-96fb7398.webp",
+  "wide": "assets/photos/tt-wide-20261202-96fb7398.webp",
+  "href": "https://www.tiktok.com/@autoservissunja/photo/7714845650763975942",
+  "title": "Radionica, decembar 2026",
+  "date": "2026-12-02",
   "cat": "opcenito",
   "source": "tiktok",
-  "post_id": "7712985651943148820",
-  "media_id": "tiktok:7712985651943148820:0"
+  "post_id": "7714845650763975942",
+  "media_id": "tiktok:7714845650763975942:0"
  },
  "_missing": {},
  "_carousel_probe": {
@@ -817,6 +853,12 @@
    "count": 0,
    "attempts": 1,
    "last": 1795820001
+  },
+  "7714845650763975942": {
+   "status": "photo",
+   "count": 3,
+   "attempts": 1,
+   "last": 1796304947
   }
  }
 }
