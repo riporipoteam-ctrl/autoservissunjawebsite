@@ -165,6 +165,11 @@ class SocialPhotoTests(unittest.TestCase):
         )
         self.assertEqual(2, rebuilt["hero"][0]["quality_v"])
 
+    def test_pasted_tiktok_link_is_parsed_with_snowflake_date(self):
+        parsed = rp.parse_direct_post("https://www.tiktok.com/@autoservissunja/video/7716589607168658708")
+        self.assertEqual(("video", "7716589607168658708", 7716589607168658708 >> 32), parsed)
+        self.assertIsNone(rp.parse_direct_post("# paste links here"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -91,7 +91,7 @@ class FrontendStaticTests(unittest.TestCase):
         urls = root.findall(ns + "url")
         self.assertEqual(len(urls), 1, "Only the actual homepage is a distinct page")
         self.assertEqual(urls[0].findtext(ns + "loc"), "https://autosunja.com/")
-        self.assertEqual(urls[0].findtext(ns + "lastmod"), "2026-11-14")
+        self.assertEqual(urls[0].findtext(ns + "lastmod"), "2026-12-02")
         self.assertNotIn("sitey.my", sitemap.read_text(encoding="utf-8"))
 
     def test_google_search_robots_allows_crawling_and_advertises_sitemap(self):

@@ -3,12 +3,13 @@ name: Fresh photos from socials
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch:
   push:
     paths:
       - 'tools/refresh_photos.py'
       - 'tools/test_refresh_photos.py'
+      - 'tools/extra_tiktok_posts.txt'
       - '.github/workflows/fresh-photos.yml'
 
 permissions:

@@ -4,6 +4,19 @@ Public website for **Auto Servis Šunja**, Hajra Lakovića 38, 73000 Goražde.
 Phone **061 297 847** · Mon–Sat 10:00–18:00, Sunday closed · Peugeot specialist.
 Instagram: [@sunja_servis_peugeot](https://www.instagram.com/sunja_servis_peugeot/)
 
+## Pasted TikTok links import within a minute
+
+- GitHub's runners cannot read TikTok's profile listing reliably (the profile is behind a captcha and tikwm returns 403), so a new post can take hours to appear.
+- Paste the post's link into `tools/extra_tiktok_posts.txt`, one per line, and commit. That file is a trigger for the fresh-photos workflow, so the post is imported on that run instead of waiting for the five-minute schedule.
+
+## Live gallery, weekly intro, creator credit (2026-12-02)
+
+- The gallery no longer patches only five fixed tiles. It renders the newest 12 posts from `photos.json`, adds newly imported posts as real tiles, keeps lightbox navigation working through event delegation, polls the GitHub feed every 60 seconds while the page is open, and refreshes immediately when the visitor returns to the tab.
+- The social importer now runs every 5 minutes instead of every 15. TikTok remains the primary source; GitHub schedules can start a little late, but new posts are no longer waiting for the old 15-minute window. The current December carousel was imported and is included in the initial gallery.
+- The logo/loading intro is now a weekly arrival. `sunja:intro:seen:v1` stores the last intro timestamp in localStorage with sessionStorage fallback, so revisiting within seven days opens the site directly with no overlay. `?skipIntro=1` still bypasses it without extending the weekly window.
+- Added the footer credit **Created by: Armin Šunja**, linked to the supplied Facebook profile, with a visible focus state.
+- Search metadata now leads with **Auto servis Goražde**, lists Auto Servis Šunja, Autoservissunja, Autosunja and Peugeot servis variants, and expands the AutoRepair schema with keywords, services and the served area. This improves relevance; no site can guarantee a first-place Google result for a broad word such as “auto”.
+
 ## Sunday-only, once-a-month 508 drive · live opening badge (2026-11-28)
 
 - The scroll-driven Peugeot 508 world now runs **only on Sundays**, judged on the visitor's own calendar day, and **at most once per calendar month** (`sunja:508:seen:v2` month stamp, stored in localStorage with a sessionStorage fallback). Every other day the page opens straight on the hero slides; the logo intro, its experience card and the post-intro site are unchanged. `?drive=preview` still forces the scene for review, and `?skipIntro=1` still skips the loader.

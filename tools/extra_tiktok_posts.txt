@@ -1,0 +1,3 @@
+# Paste one TikTok post link per line (video or photo). Lines without a link are ignored.
+# Each link is imported by the next refresh, even when TikTok's profile listing has not caught up.
+https://www.tiktok.com/@autoservissunja/video/7716589607168658708

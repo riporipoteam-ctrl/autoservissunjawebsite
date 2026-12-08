@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Auto fresh-photo sync for autosunja.sitey.my — v3.
 
-Runs from GitHub Actions every 15 minutes. TikTok is the no-credential
+Runs from GitHub Actions every 5 minutes. TikTok is the no-credential
 primary source and supports multi-image photo posts. Instagram and
 Facebook use the same pipeline: the official Meta Graph API is used when
 repository secrets are configured, with a best-effort public yt-dlp
@@ -177,8 +177,8 @@ def from_ytdlp():
         img = None
         if thumbs:
             img = sorted(thumbs, key=lambda t: (t.get("width") or 0))[-1].get("url")
-        if not img:
-            continue
+        # A new post often has no thumbnail in the flat listing. Keep it: its
+        # image is resolved from the post itself before the download.
         posts.append(_media_record("tiktok", pid, ts, img, title, post_url))
 
     log("yt-dlp TikTok photo candidates:", photo_candidates, "| expanded:", expanded_photos)
@@ -366,6 +366,92 @@ def from_meta_graph():
 
     return posts
 
+def thumbnail_of(pid):
+    """Cover image of one TikTok post, read from the post itself."""
+    for kind in ("video", "photo"):
+        try:
+            out = subprocess.run(
+                [sys.executable, "-m", "yt_dlp", "-J", "--no-warnings",
+                 "--socket-timeout", "20", f"https://www.tiktok.com/@{HANDLE}/{kind}/{pid}"],
+                capture_output=True, text=True, timeout=120)
+            if out.returncode != 0:
+                continue
+            d = json.loads(out.stdout)
+            thumbs = d.get("thumbnails") or []
+            if thumbs:
+                return sorted(thumbs, key=lambda t: (t.get("width") or 0))[-1].get("url")
+            if d.get("thumbnail"):
+                return d["thumbnail"]
+        except Exception:
+            continue
+    return None
+
+DIRECT_POSTS_FILE = os.path.join(ROOT, "tools", "extra_tiktok_posts.txt")
+
+def parse_direct_post(line):
+    """(kind, post_id, unix_ts) for a TikTok post URL, or None.
+
+    A TikTok post ID is a snowflake: its upper bits are the creation time in
+    Unix seconds, so the date is known without asking TikTok anything.
+    """
+    m = re.search(r"tiktok\.com/@[^/\s]+/(video|photo)/(\d{10,})", line or "")
+    if not m:
+        return None
+    pid = m.group(2)
+    return m.group(1), pid, int(pid) >> 32
+
+def from_direct_posts():
+    """Posts pasted by hand into tools/extra_tiktok_posts.txt, one URL per line.
+
+    The public listing can lag behind a new upload. A pasted link is imported
+    on the next run whether or not the listing has caught up.
+    """
+    try:
+        with open(DIRECT_POSTS_FILE, encoding="utf-8") as f:
+            lines = f.read().splitlines()
+    except FileNotFoundError:
+        return []
+    posts = []
+    for line in lines:
+        parsed = parse_direct_post(line)
+        if not parsed:
+            continue
+        kind, pid, ts = parsed
+        post_url = f"https://www.tiktok.com/@{HANDLE}/{kind}/{pid}"
+        if kind == "photo":
+            expanded = expand_tiktok_photo(pid, post_url, ts)
+            if expanded:
+                posts.extend(expanded)
+                continue
+        # No image yet: main() resolves it from the post itself.
+        posts.append(_media_record("tiktok", pid, ts, None, "", post_url))
+    return posts
+
+def collect_tiktok():
+    """Ask every TikTok reader and merge what they return.
+
+    A reader can serve a stale feed while another one has the newest post, so
+    the first non-empty answer no longer decides what the site can show.
+    """
+    merged, readers = {}, []
+    for name, fn in (("tikwm", from_tikwm), ("yt-dlp", from_ytdlp), ("pasted", from_direct_posts)):
+        try:
+            got = fn()
+        except Exception as ex:
+            log(name, "TikTok failed:", str(ex)[:160])
+            continue
+        if not got:
+            log(name, "returned no TikTok posts")
+            continue
+        newest = max(datetime.fromtimestamp(p["ts"], timezone.utc) for p in got)
+        log(name, "TikTok media:", len(got), "| newest listed:", newest.strftime("%Y-%m-%d %H:%M"))
+        readers.append(name)
+        for p in got:
+            current = merged.get(p["media_id"])
+            if current is None or (not current.get("img") and p.get("img")):
+                merged[p["media_id"]] = p
+    return list(merged.values()), "+".join(readers) or None
+
 def fetch_full(pid):
     """Full metadata for one post: (title, description) or ('', '').
     Tries the /photo/ URL, then the /video/ URL (posts can be either)."""
@@ -495,17 +581,8 @@ def rebuild_display_pools(pools):
     return pools
 
 def main():
-    # TikTok: TikWM first because it exposes every image in photo carousels.
-    tiktok_posts, tiktok_reader = [], None
-    for name, fn in (("tikwm", from_tikwm), ("yt-dlp", from_ytdlp)):
-        try:
-            tiktok_posts = fn()
-            if tiktok_posts:
-                tiktok_reader = name
-                break
-            log(name, "returned no TikTok posts")
-        except Exception as ex:
-            log(name, "TikTok failed:", str(ex)[:160])
+    # TikTok: every reader is merged; TikWM exposes every image in carousels.
+    tiktok_posts, tiktok_reader = collect_tiktok()
 
     meta_posts = []
     try:
@@ -703,6 +780,11 @@ def main():
         )
         if is_known and not upgrade_existing:
             continue
+        if not p.get("img"):
+            p["img"] = thumbnail_of(p["post_id"])
+            if not p["img"]:
+                log("no image available yet for", p["media_id"])
+                continue
         cat, cat_ok = cat_for(p, allow_fetch=True)
         try:
             resp = requests.get(p["img"], headers=UA, timeout=40)
