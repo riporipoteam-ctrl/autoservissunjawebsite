@@ -70,7 +70,7 @@
 
         function canRotate() {
             return !document.hidden &&
-                !document.documentElement.classList.contains("sunja-intro-active");
+                !document.documentElement.classList.contains("intro-on");
         }
 
         function clearCycle() {
