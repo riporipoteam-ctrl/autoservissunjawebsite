@@ -209,34 +209,6 @@
    "media_id": "tiktok:7699971396864134421:0",
    "media_index": 0,
    "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-wide-20261017-8d087753.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7697738557175123220",
-   "title": "ECU jedinica",
-   "date": "2026-10-17",
-   "cat": "elektrika",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7697738557175123220",
-   "media_id": "tiktok:7697738557175123220:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7697738557175123220",
-   "title": "Radionica, oktobar 2026",
-   "date": "2026-10-17",
-   "cat": "opcenito",
-   "source": "tiktok",
-   "post_id": "7697738557175123220",
-   "media_id": "tiktok:7697738557175123220:1",
-   "media_index": 1,
-   "quality_v": 2,
-   "src": "assets/photos/tt-wide-20261017-1d25139f.webp",
-   "cat_checked": true,
-   "cat_v": true
   }
  ],
  "gallery": [
@@ -449,34 +421,6 @@
    "media_id": "tiktok:7699971396864134421:0",
    "media_index": 0,
    "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261017-8d087753.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7697738557175123220",
-   "title": "ECU jedinica",
-   "date": "2026-10-17",
-   "cat": "elektrika",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7697738557175123220",
-   "media_id": "tiktok:7697738557175123220:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7697738557175123220",
-   "title": "Radionica, oktobar 2026",
-   "date": "2026-10-17",
-   "cat": "opcenito",
-   "source": "tiktok",
-   "post_id": "7697738557175123220",
-   "media_id": "tiktok:7697738557175123220:1",
-   "media_index": 1,
-   "quality_v": 2,
-   "src": "assets/photos/tt-20261017-1d25139f.webp",
-   "cat_checked": true,
-   "cat_v": true
   }
  ],
  "heroMobile": [
@@ -689,34 +633,6 @@
    "media_id": "tiktok:7699971396864134421:0",
    "media_index": 0,
    "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261017-8d087753.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7697738557175123220",
-   "title": "ECU jedinica",
-   "date": "2026-10-17",
-   "cat": "elektrika",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7697738557175123220",
-   "media_id": "tiktok:7697738557175123220:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7697738557175123220",
-   "title": "Radionica, oktobar 2026",
-   "date": "2026-10-17",
-   "cat": "opcenito",
-   "source": "tiktok",
-   "post_id": "7697738557175123220",
-   "media_id": "tiktok:7697738557175123220:1",
-   "media_index": 1,
-   "quality_v": 2,
-   "src": "assets/photos/tt-20261017-1d25139f.webp",
-   "cat_checked": true,
-   "cat_v": true
   }
  ],
  "services": {
