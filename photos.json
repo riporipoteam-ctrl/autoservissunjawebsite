@@ -167,48 +167,6 @@
    "media_id": "tiktok:7701450413211520276:0",
    "media_index": 0,
    "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-wide-20261023-72158e75.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7699972445880536341",
-   "title": "Motor pod haubom",
-   "date": "2026-10-23",
-   "cat": "opcenito",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7699972445880536341",
-   "media_id": "tiktok:7699972445880536341:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-wide-20261023-180d1783.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7699972162886618388",
-   "title": "Dijagnostika u kabini",
-   "date": "2026-10-23",
-   "cat": "dijagnostika",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7699972162886618388",
-   "media_id": "tiktok:7699972162886618388:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-wide-20261023-10c0b05f.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7699971396864134421",
-   "title": "Pregled motora",
-   "date": "2026-10-23",
-   "cat": "opcenito",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7699971396864134421",
-   "media_id": "tiktok:7699971396864134421:0",
-   "media_index": 0,
-   "quality_v": 2
   }
  ],
  "gallery": [
@@ -377,48 +335,6 @@
    "source": "tiktok",
    "post_id": "7701450413211520276",
    "media_id": "tiktok:7701450413211520276:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261023-72158e75.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7699972445880536341",
-   "title": "Motor pod haubom",
-   "date": "2026-10-23",
-   "cat": "opcenito",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7699972445880536341",
-   "media_id": "tiktok:7699972445880536341:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261023-180d1783.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7699972162886618388",
-   "title": "Dijagnostika u kabini",
-   "date": "2026-10-23",
-   "cat": "dijagnostika",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7699972162886618388",
-   "media_id": "tiktok:7699972162886618388:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261023-10c0b05f.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7699971396864134421",
-   "title": "Pregled motora",
-   "date": "2026-10-23",
-   "cat": "opcenito",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7699971396864134421",
-   "media_id": "tiktok:7699971396864134421:0",
    "media_index": 0,
    "quality_v": 2
   }
@@ -591,57 +507,9 @@
    "media_id": "tiktok:7701450413211520276:0",
    "media_index": 0,
    "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261023-72158e75.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7699972445880536341",
-   "title": "Motor pod haubom",
-   "date": "2026-10-23",
-   "cat": "opcenito",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7699972445880536341",
-   "media_id": "tiktok:7699972445880536341:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261023-180d1783.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7699972162886618388",
-   "title": "Dijagnostika u kabini",
-   "date": "2026-10-23",
-   "cat": "dijagnostika",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7699972162886618388",
-   "media_id": "tiktok:7699972162886618388:0",
-   "media_index": 0,
-   "quality_v": 2
-  },
-  {
-   "src": "assets/photos/tt-20261023-10c0b05f.webp",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7699971396864134421",
-   "title": "Pregled motora",
-   "date": "2026-10-23",
-   "cat": "opcenito",
-   "cat_checked": true,
-   "cat_v": true,
-   "source": "tiktok",
-   "post_id": "7699971396864134421",
-   "media_id": "tiktok:7699971396864134421:0",
-   "media_index": 0,
-   "quality_v": 2
   }
  ],
  "services": {
-  "dijagnostika": {
-   "src": "assets/photos/tt-20261023-180d1783.webp",
-   "date": "2026-10-23",
-   "href": "https://www.tiktok.com/@autoservissunja/photo/7699972162886618388",
-   "source": "tiktok"
-  },
   "elektrika": {
    "src": "assets/photos/tt-20261108-234cf88c.webp",
    "date": "2026-11-08",
